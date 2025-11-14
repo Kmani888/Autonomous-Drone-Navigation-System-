@@ -33,7 +33,7 @@ Ensure you have the following prerequisites installed:
 - AirSim or Gazebo
 
 Clone the repository:
-git clone https://github.com/nikulram/Advanced-Autonomous-Drone-Navigation-System.git
+git clone https://github.com/Kmani888/Advanced-Autonomous-Drone-Navigation-System.git
 
 cd Advanced-Autonomous-Drone-Navigation-System
 pip install -r requirements.txt
